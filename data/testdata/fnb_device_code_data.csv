@@ -1,0 +1,14 @@
+device_code,expected_result,description
+ABC123,success,Valid device code
+XYZ789,success,Valid device code 2
+abc123,success,Lowercase device code (case insensitive)
+123456,success,Device code with numbers only
+ABCDEF,success,Device code with letters only
+WRONG1,error,Invalid device code
+ABC12,error,Device code with 5 chars
+ABC1234,error,Device code with 7 chars
+ABC@#!,error,Device code with special chars
+ABC 12,error,Device code with spaces
+,error,Empty device code
+EXP000,error,Expired device code
+USED01,error,Already used device code

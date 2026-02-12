@@ -1,0 +1,17 @@
+# ==============================================================================
+# Mobile Automation Framework - Development Dependencies
+# ==============================================================================
+
+# Include base requirements
+-r requirements.txt
+
+# Linting and formatting
+robotframework-robocop>=4.0.0
+robotframework-tidy>=4.0.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.0.0
+
+# Testing utilities
+pytest>=7.0.0

@@ -1,0 +1,28 @@
+# Common Configuration
+# ====================
+
+# Test execution settings
+execution:
+  parallel: false
+  retry_count: 2
+  screenshot_on_failure: true
+  video_recording: false
+
+# Reporting
+reporting:
+  output_dir: "reports"
+  log_level: "INFO"
+
+# Environment URLs (if needed for web views)
+environments:
+  dev:
+    base_url: "https://dev.sapo.vn"
+  staging:
+    base_url: "https://staging.sapo.vn"
+  production:
+    base_url: "https://sapo.vn"
+
+# Test data paths
+test_data:
+  credentials: "data/credentials/credentials.yaml"
+  test_data: "data/testdata/"

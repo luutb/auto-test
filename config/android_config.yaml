@@ -1,0 +1,41 @@
+# Android Configuration
+# =====================
+
+appium:
+  server: "http://127.0.0.1:4723"
+  timeout: 30
+
+capabilities:
+  platformName: "Android"
+  automationName: "UiAutomator2"
+  deviceName: "Android Emulator"
+  platformVersion: "14"
+  appPackage: "com.sapo.dev"
+  appActivity: ".MainActivity"
+  noReset: true
+  fullReset: false
+  newCommandTimeout: 300
+  autoGrantPermissions: true
+
+# Device profiles for different testing scenarios
+devices:
+  emulator:
+    deviceName: "Android Emulator"
+    platformVersion: "14"
+    udid: "emulator-5554"
+
+  pixel_7:
+    deviceName: "Pixel 7"
+    platformVersion: "14"
+    udid: ""
+
+  samsung_s23:
+    deviceName: "Samsung Galaxy S23"
+    platformVersion: "13"
+    udid: ""
+
+# Timeouts (in seconds)
+timeouts:
+  implicit_wait: 10
+  explicit_wait: 30
+  page_load: 60

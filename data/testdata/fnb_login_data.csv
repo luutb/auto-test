@@ -1,0 +1,16 @@
+phone,password,expected_result,description
+0337972702,12345678a@,success,Valid phone and password
++84337972702,123456,success,Valid phone with +84 prefix
+0999999999,123456,error,Unregistered phone number
+0337972702,wrongpassword,error,Valid phone with wrong password
+0337972702,12345,error,Password less than 6 characters
+,123456,error,Empty phone number
+0337972702,,error,Empty password
+,,error,Empty credentials
+033797270,123456,error,Phone with 9 digits
+03379727021,123456,error,Phone with 11 digits
+033@972702,123456,error,Phone with special characters
+abcdefghij,123456,error,Phone with letters only
+0337972702,P@ssw0rd!#$,error,Password with special chars (if not registered)
+' OR '1'='1,123456,error,SQL injection attempt in phone
+0337972702,' OR '1'='1,error,SQL injection attempt in password

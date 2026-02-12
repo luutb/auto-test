@@ -1,0 +1,11 @@
+phone,otp_code,expected_result,description
+0337972702,123456,success,Valid phone and OTP
++84337972702,123456,success,Phone with +84 prefix
+0337972702,000000,error,Invalid OTP code
+0337972702,12345,error,OTP less than 6 digits
+0337972702,1234567,error,OTP more than 6 digits
+0337972702,12345A,error,OTP with non-numeric characters
+0337972702,,error,Empty OTP code
+0999999999,123456,send_error,Unregistered phone number
+,123456,send_error,Empty phone number
+033797270,123456,send_error,Invalid phone format (9 digits)

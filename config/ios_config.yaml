@@ -1,0 +1,41 @@
+# iOS Configuration
+# =================
+
+appium:
+  server: "http://127.0.0.1:4723"
+  timeout: 30
+
+capabilities:
+  platformName: "iOS"
+  automationName: "XCUITest"
+  deviceName: "iPhone 16 Pro"
+  platformVersion: "18.6"
+  bundleId: "com.sapo.dev"
+  noReset: true
+  fullReset: false
+  newCommandTimeout: 300
+  useNewWDA: false
+  wdaLocalPort: 8100
+
+# Device profiles for different testing scenarios
+devices:
+  simulator:
+    deviceName: "iPhone 16 Pro"
+    platformVersion: "18.6"
+    udid: ""
+
+  iphone_15:
+    deviceName: "iPhone 15"
+    platformVersion: "17.0"
+    udid: ""
+
+  iphone_14:
+    deviceName: "iPhone 14"
+    platformVersion: "16.0"
+    udid: ""
+
+# Timeouts (in seconds)
+timeouts:
+  implicit_wait: 10
+  explicit_wait: 30
+  page_load: 60

@@ -1,0 +1,10 @@
+email,password,expected_result
+valid@test.com,Password123,success
+invalid@test.com,Password123,error
+valid@test.com,wrongpassword,error
+,Password123,error
+valid@test.com,,error
+admin@company.com,Admin@123,success
+user@company.com,User@456,success
+locked@test.com,Password123,locked
+expired@test.com,Password123,expired

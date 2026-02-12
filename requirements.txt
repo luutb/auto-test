@@ -1,0 +1,20 @@
+# ==============================================================================
+# Mobile Automation Framework - Python Dependencies
+# ==============================================================================
+
+# Robot Framework Core
+robotframework>=7.0
+
+# Appium Library for Robot Framework
+robotframework-appiumlibrary>=2.0.0
+
+# Pabot for parallel execution
+robotframework-pabot>=2.16.0
+
+# Additional useful libraries
+robotframework-requests>=0.9.0
+PyYAML>=6.0
+Appium-Python-Client>=3.0.0
+
+# Utilities
+python-dotenv>=1.0.0

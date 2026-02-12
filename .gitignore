@@ -1,0 +1,80 @@
+# ==============================================================================
+# Git Ignore - Mobile Automation Framework
+# ==============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+
+# Robot Framework outputs
+*.html
+*.xml
+*.png
+output/
+log.html
+report.html
+output.xml
+screenshots/
+
+# Reports directory (keep structure, ignore contents)
+reports/*
+!reports/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Credentials (IMPORTANT: Never commit real credentials)
+data/credentials/*.yaml
+!data/credentials/credentials.yaml.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Appium
+.appium/
+
+# Node (if using npm for Appium)
+node_modules/
+
+# Test artifacts
+allure-results/
+allure-report/

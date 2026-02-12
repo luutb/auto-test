@@ -1,0 +1,38 @@
+# ==============================================================================
+# Test Data - Products
+# ==============================================================================
+
+products:
+  product_1:
+    name: "Test Product 1"
+    price: "100,000 VND"
+    quantity: 1
+    category: "Electronics"
+
+  product_2:
+    name: "Test Product 2"
+    price: "250,000 VND"
+    quantity: 2
+    category: "Fashion"
+
+  product_3:
+    name: "Test Product 3"
+    price: "50,000 VND"
+    quantity: 5
+    category: "Food"
+
+search_keywords:
+  - "Electronics"
+  - "Fashion"
+  - "Food"
+  - "Test Product"
+
+categories:
+  - id: "cat_001"
+    name: "Electronics"
+  - id: "cat_002"
+    name: "Fashion"
+  - id: "cat_003"
+    name: "Food"
+  - id: "cat_004"
+    name: "Home & Garden"
